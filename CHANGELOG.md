@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.6.4](https://github.com/equinor/fmu-sumo-explorer-js/compare/v1.6.3...v1.6.4) (2026-12-15)
+
+
+### Bug Fixes
+
+* dependency upgrades ([6b7eaa7](https://github.com/equinor/fmu-sumo-explorer-js/commit/6b7eaa7a237c1a518871562fe8dc12aa89405173))
+
 ## [1.6.3](https://github.com/equinor/fmu-sumo-explorer-js/compare/1.6.0...v1.6.3) (2026-11-26)
 
 
